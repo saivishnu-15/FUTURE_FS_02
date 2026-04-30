@@ -38,6 +38,22 @@ The system helps businesses manage incoming leads from contact forms, track thei
 ### Database:
 - MongoDB
 
----
+## 🚀 How to Run the Project
+
+### 1. Backend setup
+cd backend
+npm install
+node server.js
+
+### 2. Open frontend
+Open frontend/index.html in browser
+
+### 3. API runs on
+http://localhost:5000/api/leads
+
+## 📡 API Endpoints
+
+- GET /api/leads → Get all leads
+- POST /api/leads → Create new lead
 
 ## 📁 Project Structure
